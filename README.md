@@ -140,3 +140,20 @@ ruff check .
 python3 -m pytest -q
 python3 -m build
 ```
+
+## Citation
+
+If you use StateFuse in your research, please cite our paper:
+
+```bibtex
+@misc{volkov2026statefuse,
+  title         = {{StateFuse}: Deterministic Conflict-Preserving Memory for Multi-Agent Systems},
+  author        = {Sergey Volkov and Yang Li and Ye Luo},
+  year          = {2026},
+  eprint        = {2607.05844},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  doi           = {10.48550/arXiv.2607.05844},
+  url           = {https://arxiv.org/abs/2607.05844}
+}
+```
